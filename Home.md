@@ -26,7 +26,7 @@ hardware, and configuration files used throughout the homelab.
 ## Home
 
 ### Overview
-Brief description of the homelab and its purpose.
+The Homelab is designed to be the central hub for my activities and professional practice. Home automation/IoT, Ai agents, networking and coding sandbox, network security practice, and others.
 
 ### Current Status
 Summary of active systems and projects.
